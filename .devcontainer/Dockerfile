@@ -18,6 +18,7 @@ RUN apt-get update && apt-get install -y \
     git \
     ca-certificates \
     procps \
+    openssh-server \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
